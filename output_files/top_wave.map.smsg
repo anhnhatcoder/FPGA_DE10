@@ -1,0 +1,2 @@
+Warning (10268): Verilog HDL information at i2c_master.v(36): always construct contains both blocking and non-blocking assignments File: E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/i2c_master.v Line: 36
+Warning (10268): Verilog HDL information at clk_div.v(28): always construct contains both blocking and non-blocking assignments File: E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/clk_div.v Line: 28

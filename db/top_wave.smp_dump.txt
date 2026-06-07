@@ -1,0 +1,7 @@
+
+State Machine - |top_wave|i2c_config:i2c_inst|control_state
+Name control_state.11 control_state.10 control_state.01 control_state.00 
+control_state.00 0 0 0 0 
+control_state.01 0 0 1 1 
+control_state.10 0 1 0 1 
+control_state.11 1 0 0 1 

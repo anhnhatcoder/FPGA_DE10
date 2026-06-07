@@ -1,0 +1,1 @@
+Warning (10268): Verilog HDL information at i2c_master.v(36): always construct contains both blocking and non-blocking assignments File: D:/Download/New folder/LAB_v1_DE10/i2c_master.v Line: 36

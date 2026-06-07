@@ -1,0 +1,347 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/simulation/modelsim
+vadd_signal
+Z1 !s110 1761155939
+!i10b 1
+!s100 oJLS@C2[@;H7PNYIVGP=D3
+IfU9<Sz1U[X^Bc70AQig:U1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1761149555
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/add_signal.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/add_signal.v
+L0 1
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1761155939.000000
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/add_signal.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/add_signal.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+vamp_mode
+R1
+!i10b 1
+!s100 ]gYe;<WdJ_nh[Q9fDZ2023
+IG<5W0UKB;O^NlGUW5[AP^1
+R2
+R0
+w1761149415
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/amp_mode.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/amp_mode.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/amp_mode.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/amp_mode.v|
+!i113 1
+R5
+R6
+vclk_div
+R1
+!i10b 1
+!s100 HMmH]@M=`k038aEZoiBCo3
+ICWngndKZjKc;K2cQdcCo:1
+R2
+R0
+w1761121847
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/clk_div.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/clk_div.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/clk_div.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/clk_div.v|
+!i113 1
+R5
+R6
+vecg_wave
+R1
+!i10b 1
+!s100 4V@KzBMW`ImGLOU4DWV9:3
+IN>C``XWcE[d61<n4^?[Zz2
+R2
+R0
+w1761130120
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/ecg_wave.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/ecg_wave.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/ecg_wave.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/ecg_wave.v|
+!i113 1
+R5
+R6
+vHex_display
+Z7 !s110 1761155940
+!i10b 1
+!s100 F?QYc^h^NcRUBL73KQK:13
+IV:iPD<P@=?8[[?jjaX7:73
+R2
+R0
+w1761144681
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/Hex_display.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/Hex_display.v
+L0 1
+R3
+r1
+!s85 0
+31
+Z8 !s108 1761155940.000000
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/Hex_display.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/Hex_display.v|
+!i113 1
+R5
+R6
+n@hex_display
+vi2c_config
+R7
+!i10b 1
+!s100 j>4oz@jHdkeo6OMkjD3ei2
+II9HC];@E<PUN[XNSUhbFG3
+R2
+R0
+w1761031743
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/i2c_config.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/i2c_config.v
+L0 1
+R3
+r1
+!s85 0
+31
+R8
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/i2c_config.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/i2c_config.v|
+!i113 1
+R5
+R6
+vi2c_master
+R7
+!i10b 1
+!s100 mTk?bXSGSA=9XK33]:CAe3
+IcebiKj>6i99nSe;a:L42U2
+R2
+R0
+w1760419740
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/i2c_master.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/i2c_master.v
+L0 1
+R3
+r1
+!s85 0
+31
+R8
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/i2c_master.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/i2c_master.v|
+!i113 1
+R5
+R6
+vmulin_oneout
+!s110 1761156856
+!i10b 1
+!s100 B[R]J`h]jXm9Wa5WDz<eF2
+IOWYS@1MeF4`2hJjeB<hBV0
+R2
+R0
+w1761156841
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/mulin_oneout.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/mulin_oneout.v
+L0 1
+R3
+r1
+!s85 0
+31
+!s108 1761156856.000000
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/mulin_oneout.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/mulin_oneout.v|
+!i113 1
+R5
+R6
+vnoise_wave
+R7
+!i10b 1
+!s100 N[08Dia5=j=eX@:gX[PJf2
+INK0IR?=6eXzSJCI1WjMd52
+R2
+R0
+w1761155722
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/noise_wave.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/noise_wave.v
+L0 1
+R3
+r1
+!s85 0
+31
+R8
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/noise_wave.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/noise_wave.v|
+!i113 1
+R5
+R6
+vpiso_converter
+R7
+!i10b 1
+!s100 WcUD3L]6bl`UzOn?Q_I_O2
+IXal3M<EE91YndZ@kT:i?02
+R2
+R0
+w1761144448
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/piso_converter.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/piso_converter.v
+L0 1
+R3
+r1
+!s85 0
+31
+R8
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/piso_converter.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/piso_converter.v|
+!i113 1
+R5
+R6
+vsawtooth_wave
+R7
+!i10b 1
+!s100 gNhjD>U1BjVFR0PG3[YZ33
+I]]_@e:o0TZ]Bz5ei:8F;I0
+R2
+R0
+w1761130100
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/sawtooth_wave.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/sawtooth_wave.v
+L0 1
+R3
+r1
+!s85 0
+31
+R8
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/sawtooth_wave.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/sawtooth_wave.v|
+!i113 1
+R5
+R6
+vsine_wave
+R7
+!i10b 1
+!s100 6P=AmWaS5dg4g_52Q7z7@3
+I`JDg3U]kgo7DGf3:cRcoP1
+R2
+R0
+w1761130090
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/sine_wave.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/sine_wave.v
+L0 1
+R3
+r1
+!s85 0
+31
+R8
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/sine_wave.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/sine_wave.v|
+!i113 1
+R5
+R6
+vsquare_wave
+R7
+!i10b 1
+!s100 1`aZ2O51QPOXQl1:nH2GC3
+I[iz2le[V:TWPz1^lb`QLH2
+R2
+R0
+w1761130062
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/square_wave.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/square_wave.v
+L0 1
+R3
+r1
+!s85 0
+31
+R8
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/square_wave.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/square_wave.v|
+!i113 1
+R5
+R6
+vtb_top_wave_1
+R7
+!i10b 1
+!s100 ^GMjcdA@kh]0MdOCT^UaG1
+IOImVCBJNoJPPVKVmFV]6Y3
+R2
+R0
+w1761153477
+8E:\Hais_files\hk_251\DSP_FPGA\Lab_content\LAB_v1_DE10\tb_top_wave_1.v
+FE:\Hais_files\hk_251\DSP_FPGA\Lab_content\LAB_v1_DE10\tb_top_wave_1.v
+L0 3
+R3
+r1
+!s85 0
+31
+R8
+!s107 E:\Hais_files\hk_251\DSP_FPGA\Lab_content\LAB_v1_DE10\tb_top_wave_1.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:\Hais_files\hk_251\DSP_FPGA\Lab_content\LAB_v1_DE10\tb_top_wave_1.v|
+!i113 1
+R5
+R6
+vtop_wave
+!s110 1761156520
+!i10b 1
+!s100 M^8?T]b6HJ1==G8zWdfNn3
+I_2c3Vcj9ce8noBWN_8Vf40
+R2
+R0
+w1761156511
+8E:\Hais_files\hk_251\DSP_FPGA\Lab_content\LAB_v1_DE10\top_wave.v
+FE:\Hais_files\hk_251\DSP_FPGA\Lab_content\LAB_v1_DE10\top_wave.v
+L0 1
+R3
+r1
+!s85 0
+31
+!s108 1761156520.000000
+!s107 E:\Hais_files\hk_251\DSP_FPGA\Lab_content\LAB_v1_DE10\top_wave.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:\Hais_files\hk_251\DSP_FPGA\Lab_content\LAB_v1_DE10\top_wave.v|
+!i113 1
+R5
+R6
+vtriangle_wave
+R1
+!i10b 1
+!s100 82jg1Cz`RUb:<zYoC]@gU2
+ID9Ja4kZEQ^J20Y4IO=`a42
+R2
+R0
+w1761144471
+8E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/triangle_wave.v
+FE:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/triangle_wave.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/triangle_wave.v|
+!s90 -reportprogress|300|-work|work|-stats=none|E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/triangle_wave.v|
+!i113 1
+R5
+R6

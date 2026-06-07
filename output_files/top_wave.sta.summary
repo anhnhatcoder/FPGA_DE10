@@ -1,0 +1,197 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'clk'
+Slack : -6.501
+TNS   : -111.336
+
+Type  : Slow 1100mV 85C Model Setup 'clk_div:clk_conf|clk_push[1]'
+Slack : -4.662
+TNS   : -173.457
+
+Type  : Slow 1100mV 85C Model Setup 'clk_div:clk_conf|clk_push[9]'
+Slack : -2.792
+TNS   : -132.501
+
+Type  : Slow 1100mV 85C Model Setup 'clk_div:clk_conf|tmp_clk'
+Slack : -2.212
+TNS   : -72.598
+
+Type  : Slow 1100mV 85C Model Hold 'clk'
+Slack : 0.390
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'clk_div:clk_conf|clk_push[1]'
+Slack : 0.453
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'clk_div:clk_conf|tmp_clk'
+Slack : 0.518
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'clk_div:clk_conf|clk_push[9]'
+Slack : 0.806
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clk_div:clk_conf|tmp_clk'
+Slack : -2.174
+TNS   : -78.937
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clk'
+Slack : -0.585
+TNS   : -20.362
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clk_div:clk_conf|clk_push[1]'
+Slack : -0.394
+TNS   : -37.115
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clk_div:clk_conf|clk_push[9]'
+Slack : -0.394
+TNS   : -33.174
+
+Type  : Slow 1100mV 0C Model Setup 'clk'
+Slack : -6.325
+TNS   : -107.452
+
+Type  : Slow 1100mV 0C Model Setup 'clk_div:clk_conf|clk_push[1]'
+Slack : -4.672
+TNS   : -173.797
+
+Type  : Slow 1100mV 0C Model Setup 'clk_div:clk_conf|clk_push[9]'
+Slack : -2.728
+TNS   : -128.552
+
+Type  : Slow 1100mV 0C Model Setup 'clk_div:clk_conf|tmp_clk'
+Slack : -2.199
+TNS   : -69.072
+
+Type  : Slow 1100mV 0C Model Hold 'clk'
+Slack : 0.244
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'clk_div:clk_conf|clk_push[1]'
+Slack : 0.437
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'clk_div:clk_conf|tmp_clk'
+Slack : 0.472
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'clk_div:clk_conf|clk_push[9]'
+Slack : 0.800
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clk_div:clk_conf|tmp_clk'
+Slack : -2.174
+TNS   : -78.299
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clk'
+Slack : -0.609
+TNS   : -21.931
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clk_div:clk_conf|clk_push[1]'
+Slack : -0.394
+TNS   : -36.542
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clk_div:clk_conf|clk_push[9]'
+Slack : -0.394
+TNS   : -31.902
+
+Type  : Fast 1100mV 85C Model Setup 'clk'
+Slack : -4.802
+TNS   : -62.569
+
+Type  : Fast 1100mV 85C Model Setup 'clk_div:clk_conf|clk_push[1]'
+Slack : -2.608
+TNS   : -91.024
+
+Type  : Fast 1100mV 85C Model Setup 'clk_div:clk_conf|clk_push[9]'
+Slack : -1.377
+TNS   : -64.740
+
+Type  : Fast 1100mV 85C Model Setup 'clk_div:clk_conf|tmp_clk'
+Slack : -1.002
+TNS   : -33.108
+
+Type  : Fast 1100mV 85C Model Hold 'clk_div:clk_conf|tmp_clk'
+Slack : 0.124
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'clk_div:clk_conf|clk_push[1]'
+Slack : 0.154
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'clk'
+Slack : 0.206
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'clk_div:clk_conf|clk_push[9]'
+Slack : 0.377
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clk_div:clk_conf|tmp_clk'
+Slack : -2.174
+TNS   : -62.542
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clk'
+Slack : -0.613
+TNS   : -5.332
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clk_div:clk_conf|clk_push[1]'
+Slack : -0.079
+TNS   : -1.895
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clk_div:clk_conf|clk_push[9]'
+Slack : 0.004
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'clk'
+Slack : -4.106
+TNS   : -52.548
+
+Type  : Fast 1100mV 0C Model Setup 'clk_div:clk_conf|clk_push[1]'
+Slack : -2.424
+TNS   : -83.140
+
+Type  : Fast 1100mV 0C Model Setup 'clk_div:clk_conf|clk_push[9]'
+Slack : -1.203
+TNS   : -55.755
+
+Type  : Fast 1100mV 0C Model Setup 'clk_div:clk_conf|tmp_clk'
+Slack : -0.886
+TNS   : -27.109
+
+Type  : Fast 1100mV 0C Model Hold 'clk_div:clk_conf|tmp_clk'
+Slack : 0.070
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'clk_div:clk_conf|clk_push[1]'
+Slack : 0.157
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'clk'
+Slack : 0.196
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'clk_div:clk_conf|clk_push[9]'
+Slack : 0.349
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clk_div:clk_conf|tmp_clk'
+Slack : -2.174
+TNS   : -62.092
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clk'
+Slack : -0.590
+TNS   : -5.198
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clk_div:clk_conf|clk_push[1]'
+Slack : -0.028
+TNS   : -0.442
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clk_div:clk_conf|clk_push[9]'
+Slack : 0.046
+TNS   : 0.000
+
+------------------------------------------------------------

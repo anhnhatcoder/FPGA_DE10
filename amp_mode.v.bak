@@ -1,0 +1,10 @@
+module amp_mode(
+input clk_use,
+input [23:0]sig_in,
+input [2:0] amp_set,
+input [23:0] data_in,
+output [23:0] sig_out
+);
+reg [2:0] amp_value;
+assign sig_out ={amp_set,sig_in[19:0]};
+endmodule

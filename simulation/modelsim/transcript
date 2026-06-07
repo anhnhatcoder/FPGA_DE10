@@ -1,0 +1,35 @@
+# Compile of triangle_wave.v was successful.
+# Compile of add_signal.v was successful.
+# Compile of amp_mode.v was successful.
+# Compile of clk_div.v was successful.
+# Compile of ecg_wave.v was successful.
+# Compile of Hex_display.v was successful.
+# Compile of i2c_config.v was successful.
+# Compile of i2c_master.v was successful.
+# Compile of mulin_oneout.v was successful.
+# Compile of noise_wave.v was successful.
+# Compile of piso_converter.v was successful.
+# Compile of sawtooth_wave.v was successful.
+# Compile of sine_wave.v was successful.
+# Compile of square_wave.v was successful.
+# Compile of tb_top_wave_1.v was successful.
+# Compile of top_wave.v was successful.
+# 16 compiles, 0 failed with no errors.
+# Compile of triangle_wave.v was successful.
+# Compile of add_signal.v was successful.
+# Compile of amp_mode.v was successful.
+# Compile of clk_div.v was successful.
+# Compile of ecg_wave.v was successful.
+# Compile of Hex_display.v was successful.
+# Compile of i2c_config.v was successful.
+# Compile of i2c_master.v was successful.
+# Compile of mulin_oneout.v was successful.
+# Compile of noise_wave.v was successful.
+# Compile of piso_converter.v was successful.
+# Compile of sawtooth_wave.v was successful.
+# Compile of sine_wave.v was successful.
+# Compile of square_wave.v was successful.
+# Compile of tb_top_wave_1.v was successful.
+# Compile of top_wave.v was successful.
+# 16 compiles, 0 failed with no errors.
+vsim -gui -l msim_transcript work.tb_top_wave_1

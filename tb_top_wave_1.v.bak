@@ -1,0 +1,134 @@
+`timescale 1ns/1ps
+
+module tb_top_wave_1;
+
+    // -------------------------------
+    // Inputs
+    // -------------------------------
+    reg clk;
+    reg rst_n;
+    reg [2:0] wave_mode;
+    reg [2:0] ampli_lvl;
+    reg [1:0] freq_sel;
+    reg noise_sel;
+
+    // -------------------------------
+    // Outputs
+    // -------------------------------
+    wire [6:0] HEX5, HEX4, HEX3, HEX2, HEX1, HEX0;
+    wire [23:0] data_out;
+    wire [23:0] data_out_si;
+    wire [3:0] LED;
+    wire main_clk;
+    wire audio_clk;
+    wire done_flag;
+
+    // -------------------------------
+    // Audio codec I/O (can stay floating for sim)
+    // -------------------------------
+    wire AUD_ADCLRCK;
+    reg  AUD_ADCDAT;
+    wire AUD_DACLRCK;
+    wire AUD_DACDAT;
+    wire AUD_XCK;
+    wire AUD_BCLK;
+    wire AUD_I2C_SCLK;
+    wire AUD_I2C_SDAT;
+
+    // -------------------------------
+    // Clock generation
+    // -------------------------------
+    initial begin
+        clk = 0;
+        forever #10 clk = ~clk; // 50 MHz → period = 20ns
+    end
+
+    // -------------------------------
+    // DUT instantiation
+    // -------------------------------
+    top_wave dut (
+        .clk(clk),
+        .rst_n(rst_n),
+        .wave_mode(wave_mode),
+        .ampli_lvl(ampli_lvl),
+        .freq_sel(freq_sel),
+        .noise_sel(noise_sel),
+        .HEX5(HEX5),
+        .HEX4(HEX4),
+        .HEX3(HEX3),
+        .HEX2(HEX2),
+        .HEX1(HEX1),
+        .HEX0(HEX0),
+        .data_out(data_out),
+        .data_out_si(data_out_si),
+        .AUD_ADCLRCK(AUD_ADCLRCK),
+        .AUD_ADCDAT(AUD_ADCDAT),
+        .AUD_DACLRCK(AUD_DACLRCK),
+        .AUD_DACDAT(AUD_DACDAT),
+        .AUD_XCK(AUD_XCK),
+        .AUD_BCLK(AUD_BCLK),
+        .AUD_I2C_SCLK(AUD_I2C_SCLK),
+        .AUD_I2C_SDAT(AUD_I2C_SDAT),
+        .LED(LED),
+        .main_clk(main_clk),
+        .audio_clk(audio_clk),
+        .done_flag(done_flag)
+    );
+
+    // -------------------------------
+    // Stimulus
+    // -------------------------------
+    initial begin
+        // Initial conditions
+        rst_n = 0;
+        wave_mode = 3'b001;
+        ampli_lvl = 3'b000; // medium amplitude
+        freq_sel  = 2'b01;  // some frequency
+        noise_sel = 0;
+        AUD_ADCDAT = 1;
+
+        // Apply reset
+        #100;
+        rst_n = 1;
+
+        // Run sine wave first
+        //wave_mode = 3'b000;
+	//ampli_lvl=3'b101;
+        #2000000;
+
+        // Change to triangle
+        //wave_mode = 3'b001;
+	//noise_sel = 1;
+        #20000;
+
+        // Change to sawtooth
+        //wave_mode = 3'b010;
+	freq_sel=2'b10;
+        #20000;
+
+        // Change to ECG
+        //wave_mode = 3'b011;
+        #200000;
+
+        // Enable noise addition
+        //
+        #200000;
+
+        // Change amplitude
+        //ampli_lvl = 3'b101;
+        #1000000;
+
+        // Finish simulation
+        $display("Simulation finished.");
+        $stop;
+    end
+
+    // -------------------------------
+    // Monitor values
+    // -------------------------------
+    initial begin
+        $display("time\t wave_mode\t ampli_lvl\t noise_sel\t data_out");
+        $monitor("%0t\t %b\t %b\t %b\t %h", $time, wave_mode, ampli_lvl, noise_sel, data_out);
+    end
+
+endmodule

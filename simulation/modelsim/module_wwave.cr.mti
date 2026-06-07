@@ -1,0 +1,113 @@
+E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/triangle_wave.v {1 {vlog -work work -stats=none E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/triangle_wave.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module triangle_wave
+
+Top level modules:
+	triangle_wave
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/sine_wave.v {1 {vlog -work work -stats=none E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/sine_wave.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module sine_wave
+
+Top level modules:
+	sine_wave
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/i2c_master.v {1 {vlog -work work -stats=none E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/i2c_master.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module i2c_master
+
+Top level modules:
+	i2c_master
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/tb_top_wave_1.v {1 {vlog -work work -stats=none {E:\Hais_files\hk_251\DSP_FPGA\Lab_content\LAB_v1_DE10\tb_top_wave_1.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_top_wave_1
+
+Top level modules:
+	tb_top_wave_1
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/amp_mode.v {1 {vlog -work work -stats=none E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/amp_mode.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module amp_mode
+
+Top level modules:
+	amp_mode
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/piso_converter.v {1 {vlog -work work -stats=none E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/piso_converter.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module piso_converter
+
+Top level modules:
+	piso_converter
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/Hex_display.v {1 {vlog -work work -stats=none E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/Hex_display.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module Hex_display
+
+Top level modules:
+	Hex_display
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/i2c_config.v {1 {vlog -work work -stats=none E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/i2c_config.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module i2c_config
+
+Top level modules:
+	i2c_config
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/clk_div.v {1 {vlog -work work -stats=none E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/clk_div.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module clk_div
+
+Top level modules:
+	clk_div
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/add_signal.v {1 {vlog -work work -stats=none E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/add_signal.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module add_signal
+
+Top level modules:
+	add_signal
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/noise_wave.v {1 {vlog -work work -stats=none E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/noise_wave.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module noise_wave
+
+Top level modules:
+	noise_wave
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/ecg_wave.v {1 {vlog -work work -stats=none E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/ecg_wave.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module ecg_wave
+
+Top level modules:
+	ecg_wave
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/square_wave.v {1 {vlog -work work -stats=none E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/square_wave.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module square_wave
+
+Top level modules:
+	square_wave
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/sawtooth_wave.v {1 {vlog -work work -stats=none E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/sawtooth_wave.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module sawtooth_wave
+
+Top level modules:
+	sawtooth_wave
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/top_wave.v {1 {vlog -work work -stats=none {E:\Hais_files\hk_251\DSP_FPGA\Lab_content\LAB_v1_DE10\top_wave.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module top_wave
+
+Top level modules:
+	top_wave
+
+} {} {}} E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/mulin_oneout.v {1 {vlog -work work -stats=none E:/Hais_files/hk_251/DSP_FPGA/Lab_content/LAB_v1_DE10/mulin_oneout.v
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module mulin_oneout
+
+Top level modules:
+	mulin_oneout
+
+} {} {}}
